@@ -109,7 +109,7 @@ const systemInstruction = `
 5. 반드시 요청된 JSON Schema에 맞춰 반환합니다.
 `;
 
-const FALLBACK_MODELS = ['gemini-2.5-flash-lite', 'gemini-2.0-flash'];
+const FALLBACK_MODELS = ['gemini-3.8-flash'];
 
 async function generate(ai, contents, withSearch) {
   const config = {
